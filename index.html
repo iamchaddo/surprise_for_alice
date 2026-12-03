@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f0eb" />
+    <meta name="description" content="A little surprise for Alice and Sagar." />
+    <title>A Little Surprise</title>
+    <link rel="stylesheet" href="shuffle.css?v=9" />
+  </head>
+  <body data-mood="everyday" data-screen="locked">
+    <header class="anniversary-header">
+      <h1 class="anniversary-title">
+        Alice
+        <svg class="anniversary-heart anniversary-heart-inline" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" />
+        </svg>
+        Sagar
+      </h1>
+    </header>
+
+    <main class="app-shell">
+      <section id="unlock-view" class="state-panel unlock-panel" aria-labelledby="unlock-title">
+        <span id="broken-heart" class="broken-heart" aria-hidden="true">💔</span>
+        <p class="eyebrow">JUST FOR YOU</p>
+        <h2 id="unlock-title">A Little Surprise</h2>
+        <form id="unlock-form" class="unlock-form">
+          <button id="archive-picker" class="archive-picker" type="button" hidden>Choose Surprise File</button>
+          <input id="archive-file" type="file" accept=".json,application/json" hidden />
+          <label class="sr-only" for="archive-passphrase">Passphrase</label>
+          <input id="archive-passphrase" name="passphrase" type="password" autocomplete="off" disabled />
+          <button id="unlock-button" type="submit" disabled>Open Surprise</button>
+          <p id="unlock-status" class="unlock-status" role="status" aria-live="polite" hidden></p>
+        </form>
+      </section>
+
+      <section id="welcome-view" class="state-panel welcome-panel" aria-labelledby="welcome-title" hidden>
+        <p class="eyebrow">A LITTLE TIME TRAVEL</p>
+        <h2 id="welcome-title">A Day From Our Story</h2>
+        <p class="state-copy">Take A Chance. See Where A Day Takes You.</p>
+        <button id="shuffle-start" class="dice-button" type="button" aria-label="Shuffle to a random day" title="Shuffle to a random day" disabled><span class="dice-face" aria-hidden="true">🎲</span></button>
+        <p id="load-status" class="load-status" role="status">Finding A Day…</p>
+      </section>
+
+      <section id="chat-view" class="chat-view" aria-labelledby="chat-date" hidden>
+        <div class="day-heading">
+          <div class="day-title-group">
+            <h2 id="chat-date"></h2>
+          </div>
+          <div class="mood-pill" aria-label="Day mood">
+            <span class="mood-dot" aria-hidden="true"></span>
+            <span id="mood-label"></span>
+          </div>
+        </div>
+
+        <div id="chat-log" class="chat-log" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Moments from this day"></div>
+        <div class="chat-actions">
+          <button id="shuffle-next" class="dice-button" type="button" aria-label="Shuffle another day" title="Shuffle another day"><span class="dice-face" aria-hidden="true">🎲</span></button>
+        </div>
+      </section>
+    </main>
+
+    <script src="shuffle.js?v=7" defer></script>
+  </body>
+</html>
