@@ -524,7 +524,7 @@ button { font: inherit; }
 .message-sender {
   grid-column: 1 / -1;
   color: var(--accent);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: .015em;
 }
@@ -532,7 +532,7 @@ button { font: inherit; }
   grid-column: 1 / -1;
   margin: 0;
   color: var(--ink);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.55;
   overflow-wrap: anywhere;
   white-space: pre-wrap;
@@ -560,7 +560,7 @@ button { font: inherit; }
   grid-column: 2;
   justify-self: end;
   color: var(--muted);
-  font-size: 9px;
+  font-size: 11px;
   font-variant-numeric: tabular-nums;
   line-height: 1.2;
 }
@@ -572,7 +572,7 @@ button { font: inherit; }
   border-radius: 999px;
   background: var(--system);
   color: var(--muted);
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.5;
   text-align: center;
   overflow-wrap: anywhere;
@@ -643,12 +643,14 @@ body[data-screen="chat"] .chat-actions { flex-basis: 108px; min-height: 108px; p
   .day-heading { align-items: center; }
   .chat-log { height: min(66svh, 650px); min-height: 300px; padding: 12px 9px; border-radius: 18px; }
   .message-bubble { max-width: 88%; padding: 9px 11px 7px; }
-  .message-content { font-size: 12px; }
+  .message-content { font-size: 14px; }
+  .message-sender { font-size: 11px; }
+  .message-time { font-size: 10px; }
   .system-message { max-width: 92%; }
   body[data-screen="chat"] .day-heading { min-height: 96px; gap: 8px; padding-right: 12px; padding-left: 12px; }
   body[data-screen="chat"] .chat-actions { flex-basis: 96px; min-height: 96px; padding: 2px 12px; }
-  body[data-screen="chat"] .day-heading h2 { font-size: clamp(18px, 5vw, 25px); }
-  .mood-pill { min-height: 28px; gap: 6px; padding: 0 9px; font-size: 10px; }
+  body[data-screen="chat"] .day-heading h2 { font-size: clamp(18px, 5vw, 25px); white-space: normal; overflow-wrap: anywhere; }
+  .mood-pill { min-height: 28px; gap: 6px; padding: 0 9px; font-size: 11px; }
   body[data-screen="chat"] .chat-log { padding: 24px 9px; }
 }
 

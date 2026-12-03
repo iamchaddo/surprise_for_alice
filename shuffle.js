@@ -345,7 +345,7 @@ function detectMood(messages) {
   if (runnerUp && runnerUp.score >= strongest.score * 0.88) {
     return {
       id: "mixed",
-      label: `Mixed: ${strongest.label} + ${runnerUp.label}`,
+      label: `Mixed : ${strongest.label} + ${runnerUp.label}`,
     };
   }
   return strongest;
